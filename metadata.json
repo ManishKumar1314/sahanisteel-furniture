@@ -1,0 +1,6 @@
+{
+  "name": "Sahani Steel Furniture",
+  "description": "Premium steel furniture manufacturer of ergonomic office chairs, desks, conference tables, classroom benches, and custom solutions in Karol Bagh, New Delhi. Trusted since 2007.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
